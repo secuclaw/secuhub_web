@@ -1,0 +1,252 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "back": "Back",
+    "version": "Version",
+    "author": "Author",
+    "rating": "Rating",
+    "downloads": "Downloads",
+    "tags": "Tags",
+    "installed": "Installed",
+    "install": "Install",
+    "installing": "Installing...",
+    "category": "Category",
+    "all": "All",
+    "clear": "Clear",
+    "clearAll": "Clear All",
+    "search": "Search",
+    "noResults": "No results found",
+    "tryAdjusting": "Try adjusting your filters or search keywords",
+    "total": "{count} skills",
+    "createdAt": "Created",
+    "updatedAt": "Updated",
+    "relatedSkills": "Related Skills",
+    "skillInfo": "Skill Info",
+    "visualizationConfig": "Visualization Config",
+    "skillNotFound": "Skill Not Found"
+  },
+  "nav": {
+    "home": "Home",
+    "marketplace": "Marketplace",
+    "searchPlaceholder": "Search skills...",
+    "notifications": "Notifications"
+  },
+  "home": {
+    "hero": {
+      "title": "SecuHub",
+      "titleAccent": "Security Marketplace",
+      "subtitle": "Browse, install, and manage enterprise security skills",
+      "browseSkills": "Browse Skills",
+      "github": "GitHub"
+    },
+    "features": {
+      "title": "Why SecuHub?",
+      "securityFirst": {
+        "title": "Security First",
+        "desc": "All skills are vetted and follow security best practices"
+      },
+      "quickDeploy": {
+        "title": "Quick Deploy",
+        "desc": "Install skills with one click and start using them immediately"
+      },
+      "community": {
+        "title": "Community Driven",
+        "desc": "Built by security experts for security professionals"
+      }
+    },
+    "featured": {
+      "title": "Featured Skills",
+      "viewAll": "View All"
+    },
+    "vision": {
+      "title": "Background & Vision",
+      "subtitle": "Security Intelligence Synergy",
+      "secuclaw": {
+        "title": "SecuClaw - Empowering Individuals with All-Perspective",
+        "coreBelief": {
+          "title": "Core Belief",
+          "content": "In security, there is no absolute good or evil—only different perspectives."
+        },
+        "traditional": {
+          "title": "Traditional Security Mindset",
+          "content": "Traditional security products approach threats solely from the 'defender' perspective, focusing on building defenses, detecting threats, and responding to incidents."
+        },
+        "solution": {
+          "title": "SecuClaw Solution",
+          "content": "True security commanders must possess 'all-perspective' thinking. SecuClaw organically combines four core professional capabilities: Legal, Security, IT, and Business—creating a comprehensive security assistant with dual extreme abilities of 'light and dark'. Powered by AI, it empowers individuals to make rapid decisions and collaborate across boundaries, enabling every security professional to become a 'versatile commander'."
+        }
+      },
+      "secuhub": {
+        "title": "SecuHub - Connecting Collective Intelligence",
+        "evolution": {
+          "title": "From Individual to Team",
+          "content": "Improving individual capabilities is only one chapter in security evolution. True security defense requires team wisdom resonance, continuous knowledge accumulation, and seamless tool collaboration."
+        },
+        "platform": {
+          "title": "Open Collaboration Hub",
+          "content": "SecuHub is an open collaboration hub for security teams, enabling super individuals to connect seamlessly and evolve together—an AI-driven, human-machine symbiosis, self-evolving security operations platform."
+        },
+        "intelligence": {
+          "title": "Collective Intelligence",
+          "content": "Each SecuClaw is both an independent decision node and part of a global intelligence network. Threat intelligence, offensive/defensive experience, and compliance frameworks flow in real-time through federated learning and knowledge graphs, forming collective wisdom that surpasses the sum of individuals."
+        },
+        "future": {
+          "title": "Future Vision",
+          "content": "SecuHub is the 'digital nervous system' that security teams depend on, moving defense from passive response to proactive cognition and collective intelligence. The future of security is not islands, but networked intelligence emergence—SecuClaw empowers individuals, SecuHub connects the collective, together they redefine security."
+        }
+      }
+    }
+  },
+  "skills": {
+    "marketplace": "Skill Marketplace",
+    "filterResults": "Filter results:",
+    "noSkills": "No Skills Found",
+    "noSkillsDesc": "Try adjusting your filters or search keywords",
+    "clearFilters": "Clear Filters",
+    "sortBy": "Sort by:",
+    "sort": {
+      "downloads": "Downloads",
+      "rating": "Rating",
+      "newest": "Newest",
+      "name": "Name"
+    },
+    "searchPlaceholder": "Search skills by name, description, or tags...",
+    "category": {
+      "all": "All Skills",
+      "filter": "Category Filter",
+      "tags": "Popular Tags"
+    }
+  },
+  "skillDetail": {
+    "backToMarketplace": "Back to Marketplace",
+    "rating": "Rating",
+    "downloads": "Downloads",
+    "author": "Author",
+    "version": "Version",
+    "createdAt": "Created",
+    "updatedAt": "Updated",
+    "tags": "Tags",
+    "visualization": "Visualization Config",
+    "relatedSkills": "Related Skills",
+    "skillInfo": "Skill Info"
+  },
+  "footer": {
+    "tagline": "Enterprise Security Skill Marketplace",
+    "product": "Product",
+    "company": "Company",
+    "support": "Support",
+    "skills": "Marketplace",
+    "docs": "Documentation",
+    "apiRef": "API Reference",
+    "about": "About Us",
+    "blog": "Blog",
+    "careers": "Careers",
+    "helpCenter": "Help Center",
+    "contactSupport": "Contact Support",
+    "status": "Status Page",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2026 SecuHub. All rights reserved."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "intro": "We value your privacy",
+    "noCollection": {
+      "title": "Information Collection",
+      "content": "SecuHub is an enterprise security skill marketplace platform. We do not collect, store, or process any of your personal information. We do not require you to provide your name, email address, phone number, or any other personally identifiable information."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "content": "This website does not use cookies or other tracking technologies. We do not store any information on your device."
+    },
+    "thirdParty": {
+      "title": "Third-Party Services",
+      "content": "We do not share, sell, or exchange your information with any third parties, because we simply do not collect any personal information at all."
+    },
+    "children": {
+      "title": "Children's Privacy",
+      "content": "Our services are not intended for children under 13, and we do not knowingly collect personal information from children."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "content": "If you have any questions about this Privacy Policy, please contact us through official channels."
+    },
+    "updates": {
+      "title": "Policy Updates",
+      "content": "We may update our Privacy Policy from time to time. Any changes will be posted on this page."
+    },
+    "effectiveDate": "Effective Date: February 21, 2026"
+  },
+  "admin": {
+    "skills": {
+      "title": "Skill Management",
+      "addNew": "Add Skill",
+      "search": "Search skills...",
+      "name": "Name",
+      "category": "Category",
+      "author": "Author",
+      "version": "Version",
+      "status": "Status",
+      "actions": "Actions",
+      "edit": "Edit",
+      "delete": "Delete",
+      "save": "Save",
+      "cancel": "Cancel",
+      "active": "Active",
+      "inactive": "Inactive",
+      "noSkills": "No skills found",
+      "confirmDelete": "Are you sure you want to delete this skill?",
+      "fillRequired": "Please fill in required fields",
+      "addSkill": "Add Skill",
+      "editSkill": "Edit Skill",
+      "description": "Description",
+      "tags": "Tags",
+      "rating": "Rating",
+      "downloads": "Downloads"
+    }
+  },
+  "cookieConsent": {
+    "message": "We use cookies to improve your experience. By continuing to visit this site you agree to our use of cookies.",
+    "learnMore": "Learn more:",
+    "privacyPolicy": "Privacy Policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "acceptance": {
+      "title": "Acceptance of Terms",
+      "content": "By accessing and using our services, you agree to accept and comply with all the terms and conditions of this Terms of Service. If you do not agree to any part of these terms, you may not use our services."
+    },
+    "services": {
+      "title": "Scope of Services",
+      "content": "SecuHub provides an enterprise security skill marketplace platform that allows users to browse, install, and manage security-related skills. We reserve the right to modify or terminate services at any time."
+    },
+    "account": {
+      "title": "Account Responsibility",
+      "content": "You are responsible for maintaining the confidentiality of your account and for all activities that occur under your account. You agree to notify us immediately of any unauthorized use of your account."
+    },
+    "intellectualProperty": {
+      "title": "Intellectual Property",
+      "content": "Our services and content are protected by intellectual property laws. Unauthorized copying, distribution, or use of any materials is prohibited."
+    },
+    "limitation": {
+      "title": "Limitation of Liability",
+      "content": "To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, or consequential damages. Services are provided as is."
+    },
+    "termination": {
+      "title": "Termination",
+      "content": "We may terminate or suspend your account at any time, with or without notice, for any violation of these terms."
+    },
+    "governingLaw": {
+      "title": "Governing Law",
+      "content": "These terms shall be governed by the laws of the People's Republic of China. Any disputes arising from these terms will be resolved through arbitration."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "content": "If you have any questions about these Terms of Service, please contact us through official channels."
+    },
+    "effectiveDate": "Effective Date: February 21, 2026"
+  }
+}
